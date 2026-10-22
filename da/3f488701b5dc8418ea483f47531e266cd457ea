@@ -1,0 +1,14 @@
+C4.typ
+  h_a954843f2693a3 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "da3f488701b5dc8418ea483f47531e266cd457ea",
+  "prompts": {},
+  "humans": {
+    "h_a954843f2693a3": {
+      "author": "TTtie <me@tttie.cz>"
+    }
+  }
+}
