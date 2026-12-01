@@ -1,7 +1,7 @@
 #import "./_lib.typ": *
 
+#let unlockDate = none
 #let description = [
-  Brew a wolf potion using nether wart and bones. Drink it and tame the spawned wolves, and have them kill somebody
 ]
-#let officialName = [Pack Mentality]
+#let officialName = []
 #let hidden = false

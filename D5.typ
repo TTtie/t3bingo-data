@@ -1,7 +1,7 @@
 #import "./_lib.typ": *
 
+#let unlockDate = none
 #let description = [
-  Kill a player while under the effect of a blood potion
 ]
-#let officialName = [Blood Lust]
+#let officialName = []
 #let hidden = false

@@ -1,7 +1,7 @@
 #import "./_lib.typ": *
 
+#let unlockDate = none
 #let description = [
-  Use a ghast tear on a totem to spawn a ghast; then hit a fireball back
 ]
-#let officialName = [Return to Sender]
+#let officialName = []
 #let hidden = false

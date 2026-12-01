@@ -1,7 +1,7 @@
 #import "./_lib.typ": *
 
+#let unlockDate = none
 #let description = [
-  Right click your teammate's grave with a golden apple before they respawn
 ]
-#let officialName = [Rise Again]
+#let officialName = []
 #let hidden = false

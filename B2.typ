@@ -1,7 +1,7 @@
 #import "./_lib.typ": *
 
+#let unlockDate = none
 #let description = [
-  Throw a dirt potion at somebody
 ]
-#let officialName = [Dud on Arrival]
+#let officialName = []
 #let hidden = false

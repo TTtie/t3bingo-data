@@ -1,7 +1,7 @@
 #import "./_lib.typ": *
 
+#let unlockDate = none
 #let description = [
-  Throw a snowball at a blaze
 ]
-#let officialName = [Blaze Balled]
+#let officialName = []
 #let hidden = false

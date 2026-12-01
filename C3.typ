@@ -2,8 +2,6 @@
 
 #let unlockDate = none
 #let description = [
-  Have 3 different custom potion effects at the same time \
-  (progress goal)
 ]
-#let officialName = [How did we get here?]
+#let officialName = []
 #let hidden = false

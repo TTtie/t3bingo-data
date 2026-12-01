@@ -1,7 +1,7 @@
 #import "./_lib.typ": *
 
+#let unlockDate = none
 #let description = [
-  Kill creepers spawning from the totem and obtain disc \#13
 ]
-#let officialName = [Dropping Beats]
+#let officialName = []
 #let hidden = false

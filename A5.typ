@@ -1,7 +1,7 @@
 #import "./_lib.typ": *
 
+#let unlockDate = none
 #let description = [
-  Stack 3 heads on top of each other to create a totem
 ]
-#let officialName = [Bonehenge]
+#let officialName = []
 #let hidden = false

@@ -1,7 +1,7 @@
 #import "./_lib.typ": *
 
+#let unlockDate = none
 #let description = [
-  Use a bone meal potion on dirt
 ]
-#let officialName = [Spring Awakening]
+#let officialName = []
 #let hidden = false
